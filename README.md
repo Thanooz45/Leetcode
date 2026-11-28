@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Thanooz45/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Thanooz45/Leetcode/tree/master/0100-same-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Thanooz45/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Thanooz45/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
@@ -161,16 +162,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/Thanooz45/Leetcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Thanooz45/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Thanooz45/Leetcode/tree/master/0100-same-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Thanooz45/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Thanooz45/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/Thanooz45/Leetcode/tree/master/0100-same-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Thanooz45/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Thanooz45/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/Thanooz45/Leetcode/tree/master/0100-same-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Thanooz45/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Thanooz45/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Linked List
