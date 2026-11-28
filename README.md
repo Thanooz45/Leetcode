@@ -153,12 +153,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Thanooz45/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Thanooz45/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Thanooz45/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Thanooz45/Leetcode/tree/master/0079-word-search) |
+| [0094-binary-tree-inorder-traversal](https://github.com/Thanooz45/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Thanooz45/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Thanooz45/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Breadth-First Search
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Thanooz45/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/Thanooz45/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Thanooz45/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Linked List
@@ -265,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Thanooz45/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/Thanooz45/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 ## Newton's Method
 |  |
