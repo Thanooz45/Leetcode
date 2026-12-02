@@ -267,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/Thanooz45/Leetcode/tree/master/0175-combine-two-tables) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Thanooz45/Leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Backtracking
 |  |
