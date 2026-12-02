@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0178-rank-scores](https://github.com/Thanooz45/Leetcode/tree/master/0178-rank-scores) |
 | [1068-product-sales-analysis-i](https://github.com/Thanooz45/Leetcode/tree/master/1068-product-sales-analysis-i) |
 | [1075-project-employees-i](https://github.com/Thanooz45/Leetcode/tree/master/1075-project-employees-i) |
+| [1084-sales-analysis-iii](https://github.com/Thanooz45/Leetcode/tree/master/1084-sales-analysis-iii) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Thanooz45/Leetcode/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Backtracking
 |  |
