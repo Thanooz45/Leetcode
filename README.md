@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Thanooz45/Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Thanooz45/Leetcode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Thanooz45/Leetcode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/Thanooz45/Leetcode/tree/master/0231-power-of-two) |
 ## Queue
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Thanooz45/Leetcode/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/Thanooz45/Leetcode/tree/master/0069-sqrtx) |
+| [0231-power-of-two](https://github.com/Thanooz45/Leetcode/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/Thanooz45/Leetcode/tree/master/0507-perfect-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Thanooz45/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1872-stone-game-viii](https://github.com/Thanooz45/Leetcode/tree/master/1872-stone-game-viii) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/Thanooz45/Leetcode/tree/master/0025-reverse-nodes-in-k-group) |
+| [0231-power-of-two](https://github.com/Thanooz45/Leetcode/tree/master/0231-power-of-two) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Thanooz45/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
