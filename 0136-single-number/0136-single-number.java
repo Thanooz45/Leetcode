@@ -1,10 +1,9 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        int or=0;
+        int ans=0;
         for(int i:nums){
-            or=or^i;
+            ans=ans^i;
         }
-        return or;
-        
+        return ans;
     }
 }
